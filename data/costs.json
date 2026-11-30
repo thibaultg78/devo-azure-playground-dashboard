@@ -1,90 +1,39 @@
 {
+  "delta": 0,
+  "totalMTD": 0.0,
   "subscriptions": [
     {
-      "mtd": 1272.55,
-      "previous": 1668.92,
-      "name": "sub-idf-01"
-    },
-    {
-      "mtd": 0.0,
-      "previous": 0.0,
-      "name": "sub-lille-01"
-    },
-    {
-      "mtd": 413.58,
-      "previous": 575.57,
-      "name": "sub-lyon-01"
+      "mtd": 0,
+      "name": "sub-idf-01",
+      "previous": 0
     },
     {
       "mtd": 0,
-      "previous": 0,
-      "name": "sub-marseille-01"
-    },
-    {
-      "mtd": 75.88,
-      "previous": 81.22,
-      "name": "sub-nantes-01"
+      "name": "sub-lille-01",
+      "previous": 0
     },
     {
       "mtd": 0,
-      "previous": 0,
-      "name": "sub-temp-01"
+      "name": "sub-lyon-01",
+      "previous": 0
+    },
+    {
+      "mtd": 0,
+      "name": "sub-marseille-01",
+      "previous": 0
+    },
+    {
+      "mtd": 0,
+      "name": "sub-nantes-01",
+      "previous": 0
+    },
+    {
+      "mtd": 0,
+      "name": "sub-temp-01",
+      "previous": 0
     }
   ],
-  "lastUpdated": "2026-11-29 15:13",
-  "delta": -24.2,
-  "topRGs": [
-    {
-      "cost": 205.11,
-      "subscription": "sub-idf-01",
-      "name": "rg-nassim-laidi"
-    },
-    {
-      "cost": 205.11,
-      "subscription": "sub-idf-01",
-      "name": "rg-nicolas-bedikian"
-    },
-    {
-      "cost": 159.14,
-      "subscription": "sub-idf-01",
-      "name": "rg-taoufik-mellah"
-    },
-    {
-      "cost": 153.23,
-      "subscription": "sub-idf-01",
-      "name": "rg-thibault-gibard-coolify-n8n"
-    },
-    {
-      "cost": 118.72,
-      "subscription": "sub-lyon-01",
-      "name": "rg-we-connectivity-network-prd-01"
-    },
-    {
-      "cost": 111.25,
-      "subscription": "sub-idf-01",
-      "name": "rg-imade-bouziane"
-    },
-    {
-      "cost": 83.01,
-      "subscription": "sub-idf-01",
-      "name": "rg-fabric-global"
-    },
-    {
-      "cost": 61.23,
-      "subscription": "sub-lyon-01",
-      "name": "rg-we-connectivity-firewall-prd-01"
-    },
-    {
-      "cost": 59.96,
-      "subscription": "sub-idf-01",
-      "name": "rg-rabih-semaan"
-    },
-    {
-      "cost": 57.79,
-      "subscription": "sub-lyon-01",
-      "name": "rg-we-identity-adds-prd-01"
-    }
-  ],
-  "totalMTD": 1762.01,
-  "totalPrevious": 2325.71
+  "totalPrevious": 0.0,
+  "lastUpdated": "2026-11-30 18:34",
+  "topRGs": null
 }
