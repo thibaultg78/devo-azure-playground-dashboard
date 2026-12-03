@@ -1,90 +1,90 @@
 {
-  "delta": -95.5,
+  "totalMTD": 115.11,
+  "lastUpdated": "2026-12-03 06:27",
+  "totalPrevious": 1376.5,
+  "delta": -91.6,
   "topRGs": [
     {
-      "subscription": "sub-idf-01",
+      "cost": 47.27,
       "name": "rg-nicolas-bedikian",
-      "cost": 19.37
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
-      "name": "rg-ryan-hadjadj",
-      "cost": 7.67
-    },
-    {
-      "subscription": "sub-idf-01",
+      "cost": 14.39,
       "name": "rg-nassim-laidi",
-      "cost": 5.51
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
+      "cost": 10.58,
       "name": "rg-thibault-gibard-coolify-n8n",
-      "cost": 3.95
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
+      "cost": 10.15,
+      "name": "rg-ryan-hadjadj",
+      "subscription": "sub-idf-01"
+    },
+    {
+      "cost": 9.81,
       "name": "rg-taoufik-mellah",
-      "cost": 3.79
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
+      "cost": 3.75,
       "name": "rg-imade-bouziane",
-      "cost": 1.42
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
+      "cost": 3.08,
       "name": "rg-samir-laissaoui",
-      "cost": 1.21
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
+      "cost": 2.46,
+      "name": "mc_rg-taoufik-mellah_aks-taoufik-lab_francecentral",
+      "subscription": "sub-idf-01"
+    },
+    {
+      "cost": 2.19,
       "name": "cyberlake-managedrg",
-      "cost": 0.87
+      "subscription": "sub-idf-01"
     },
     {
-      "subscription": "sub-idf-01",
+      "cost": 2.01,
       "name": "rg-moussa-aboubakar",
-      "cost": 0.79
-    },
-    {
-      "subscription": "sub-idf-01",
-      "name": "rg-stephane-zeng",
-      "cost": 0.64
+      "subscription": "sub-idf-01"
     }
   ],
-  "lastUpdated": "2026-12-02 01:27",
-  "totalMTD": 62.31,
   "subscriptions": [
     {
+      "mtd": 115.11,
       "previous": 1376.5,
-      "name": "sub-idf-01",
-      "mtd": 48.25
+      "name": "sub-idf-01"
     },
     {
-      "previous": 0.0,
-      "name": "sub-lille-01",
-      "mtd": 0.0
-    },
-    {
+      "mtd": 0,
       "previous": 0,
-      "name": "sub-lyon-01",
-      "mtd": 14.06
+      "name": "sub-lille-01"
     },
     {
+      "mtd": 0,
       "previous": 0,
-      "name": "sub-marseille-01",
-      "mtd": 0
+      "name": "sub-lyon-01"
     },
     {
+      "mtd": 0,
       "previous": 0,
-      "name": "sub-nantes-01",
-      "mtd": 0
+      "name": "sub-marseille-01"
     },
     {
+      "mtd": 0,
       "previous": 0,
-      "name": "sub-temp-01",
-      "mtd": 0
+      "name": "sub-nantes-01"
+    },
+    {
+      "mtd": 0,
+      "previous": 0,
+      "name": "sub-temp-01"
     }
-  ],
-  "totalPrevious": 1376.5
+  ]
 }
