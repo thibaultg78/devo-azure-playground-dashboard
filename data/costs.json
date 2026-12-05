@@ -1,50 +1,50 @@
 {
+  "topRGs": [
+    {
+      "cost": 9.04,
+      "subscription": "sub-nantes-01",
+      "name": "rg-benjaminmoreaux-dc"
+    },
+    {
+      "cost": 4.31,
+      "subscription": "sub-nantes-01",
+      "name": "rg-alexandre-lesieur"
+    }
+  ],
+  "totalPrevious": 79.99,
   "subscriptions": [
     {
-      "mtd": 0,
       "previous": 0,
+      "mtd": 0,
       "name": "sub-idf-01"
     },
     {
-      "mtd": 0,
       "previous": 0,
+      "mtd": 0,
       "name": "sub-lille-01"
     },
     {
-      "mtd": 0,
       "previous": 0,
+      "mtd": 0,
       "name": "sub-lyon-01"
     },
     {
-      "mtd": 0,
       "previous": 0,
+      "mtd": 0,
       "name": "sub-marseille-01"
     },
     {
-      "mtd": 8.7,
       "previous": 79.99,
+      "mtd": 13.35,
       "name": "sub-nantes-01"
     },
     {
-      "mtd": 0,
       "previous": 0,
+      "mtd": 0,
       "name": "sub-temp-01"
     }
   ],
-  "topRGs": [
-    {
-      "subscription": "sub-nantes-01",
-      "name": "rg-benjaminmoreaux-dc",
-      "cost": 5.47
-    },
-    {
-      "subscription": "sub-nantes-01",
-      "name": "rg-alexandre-lesieur",
-      "cost": 3.23
-    }
-  ],
-  "delta": -89.1,
-  "totalPrevious": 79.99,
-  "lastUpdated": "2026-12-04 14:26",
-  "totalMTD": 8.7
+  "delta": -83.3,
+  "totalMTD": 13.35,
+  "lastUpdated": "2026-12-05 15:17"
 }
