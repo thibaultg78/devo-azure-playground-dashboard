@@ -1,90 +1,39 @@
 {
-  "totalMTD": 272.61,
-  "topRGs": [
-    {
-      "cost": 72.87,
-      "name": "rg-nicolas-bedikian",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 39.82,
-      "name": "rg-nassim-laidi",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 29.34,
-      "name": "rg-thibault-gibard-coolify-n8n",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 27.01,
-      "name": "rg-taoufik-mellah",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 17.52,
-      "name": "rg-fabric-global",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 10.68,
-      "name": "rg-ryan-hadjadj",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 10.66,
-      "name": "rg-benjaminmoreaux-dc",
-      "subscription": "sub-nantes-01"
-    },
-    {
-      "cost": 10.59,
-      "name": "rg-imade-bouziane",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 8.41,
-      "name": "rg-samir-laissaoui",
-      "subscription": "sub-idf-01"
-    },
-    {
-      "cost": 5.98,
-      "name": "cyberlake-managedrg",
-      "subscription": "sub-idf-01"
-    }
-  ],
-  "delta": -81.3,
+  "totalMTD": 0.0,
+  "topRGs": null,
+  "lastUpdated": "2026-12-07 18:40",
   "subscriptions": [
     {
-      "mtd": 256.91,
+      "previous": 0,
       "name": "sub-idf-01",
-      "previous": 1376.5
+      "mtd": 0
     },
     {
-      "mtd": 0.0,
+      "previous": 0,
       "name": "sub-lille-01",
-      "previous": 0.0
+      "mtd": 0
     },
     {
-      "mtd": 0,
+      "previous": 0,
       "name": "sub-lyon-01",
-      "previous": 0
+      "mtd": 0
     },
     {
-      "mtd": 0,
+      "previous": 0,
       "name": "sub-marseille-01",
-      "previous": 0
+      "mtd": 0
     },
     {
-      "mtd": 15.7,
+      "previous": 0,
       "name": "sub-nantes-01",
-      "previous": 79.99
+      "mtd": 0
     },
     {
-      "mtd": 0,
+      "previous": 0,
       "name": "sub-temp-01",
-      "previous": 0
+      "mtd": 0
     }
   ],
-  "totalPrevious": 1456.49,
-  "lastUpdated": "2026-12-06 15:20"
+  "delta": 0,
+  "totalPrevious": 0.0
 }
